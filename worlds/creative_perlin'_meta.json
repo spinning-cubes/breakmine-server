@@ -1,0 +1,12 @@
+{
+  "spawnPos": {
+    "x": 5,
+    "y": 80,
+    "z": 5
+  },
+  "isPrivate": true,
+  "invitedPlayers": [],
+  "creator": null,
+  "generator": "flat",
+  "seed": 872303877
+}

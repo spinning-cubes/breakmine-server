@@ -1,0 +1,59 @@
+{
+  "spawnPos": {
+    "x": 0.5,
+    "y": 4,
+    "z": 0.5
+  },
+  "isPrivate": true,
+  "invitedPlayers": [],
+  "creator": "UlyssesS.Grant",
+  "generator": "flat",
+  "seed": 2078856500,
+  "plots": {
+    "1,-1": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1766068111651
+    },
+    "0,0": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1766068184442
+    },
+    "0,1": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1766068195373
+    },
+    "-1,1": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1766068208634
+    },
+    "-1,0": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1766068216206
+    },
+    "-1,-1": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1766068225142
+    },
+    "-2,-1": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1766068240765
+    },
+    "0,-1": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1766068282600
+    },
+    "1,0": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1766068359328
+    }
+  }
+}

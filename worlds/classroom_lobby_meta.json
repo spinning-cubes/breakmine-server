@@ -1,0 +1,19 @@
+{
+  "spawnPos": {
+    "x": -4.5,
+    "y": 4,
+    "z": -4.5
+  },
+  "isPrivate": false,
+  "invitedPlayers": [],
+  "creator": null,
+  "generator": "flat",
+  "seed": 1871741134,
+  "plots": {
+    "-1,0": {
+      "owner": "kai",
+      "members": [],
+      "created": 1765803955855
+    }
+  }
+}

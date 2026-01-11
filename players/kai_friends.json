@@ -1,0 +1,27 @@
+{
+  "anya": {
+    "accepted": true,
+    "username": "anya",
+    "requestedByUser": "kai"
+  },
+  "kai": {
+    "accepted": true,
+    "username": "kai",
+    "requestedByUser": "kai"
+  },
+  "UlysessS.Grant": {
+    "accepted": false,
+    "username": "UlysessS.Grant",
+    "requestedByUser": "kai"
+  },
+  "UlyssesS,Grant": {
+    "accepted": false,
+    "username": "UlyssesS,Grant",
+    "requestedByUser": "kai"
+  },
+  "UlyssesS.Grant": {
+    "accepted": true,
+    "username": "UlyssesS.Grant",
+    "requestedByUser": "kai"
+  }
+}

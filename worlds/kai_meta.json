@@ -1,0 +1,13 @@
+{
+  "spawnPos": {
+    "x": 0.5,
+    "y": 4,
+    "z": 0.5
+  },
+  "isPrivate": false,
+  "invitedPlayers": [],
+  "creator": "kai",
+  "generator": "flat",
+  "seed": 1303225202,
+  "plots": {}
+}

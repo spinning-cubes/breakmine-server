@@ -1,0 +1,90 @@
+{
+    "lobby": {
+        "name": "Public Server",
+        "motd": "",
+        "max-players": 50,
+        "defaultWorld": "default",
+        "worlds": [
+            "default",
+            "graveyard",
+            "town",
+            "parkour",
+            "lobby",
+            "test",
+            "tes",
+            "dungeons",
+            "kai",
+            "world",
+            "gridtest"
+        ],
+        "isPrivate": false,
+        "requiresOp": false,
+        "plugins": [
+            "welcome.js",
+            "friends.js", 
+            "manager.js", 
+            "plots.js", 
+            "vanish.js",
+            "custom_blocks.js"
+        ]
+    },
+    "creative": {
+        "name": "Kai's creative server",
+        "motd": "Build anything you want here",
+        "max-players": 25,
+        "defaultWorld": "creative_perlin",
+        "worlds": [
+            "creative_1",
+            "creative_2",
+            "creative_perlin",
+            "creaive_perlin"
+        ],
+        "isPrivate": false,
+        "requiresOp": false,
+        "plugins": [
+            "welcome.js",
+            "friends.js", 
+            "manager.js", 
+            "plots.js", 
+            "vanish.js",
+            "custom_blocks.js"
+        ]
+    },
+    "grid": {
+        "name": "Grids",
+        "motd": "Build anything, just don't greif",
+        "max-players": 25,
+        "defaultWorld": "grid",
+        "worlds": [
+            "grid"
+        ],
+        "isPrivate": false,
+        "requiresOp": false,
+        "plugins": [
+            "welcome.js",
+            "friends.js", 
+            "manager.js", 
+            "plots.js", 
+            "vanish.js",
+            "custom_blocks.js"
+        ]
+    },
+    "class": {
+        "name": "Classroom",
+        "motd": "/world go <teacher_world>",
+        "max-players": 50,
+        "defaultWorld": "classroom_lobby",
+        "worlds": [
+            "classroom_lobby"
+        ],
+        "isPrivate": false,
+        "requiresOp": false,
+        "plugins": [
+            "custom_blocks.js", 
+            "friends.js", 
+            "manager.js", 
+            "plots.js", 
+            "vanish.js"
+        ]
+    }
+}

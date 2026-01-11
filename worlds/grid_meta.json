@@ -1,0 +1,158 @@
+{
+  "spawnPos": {
+    "x": 8.717594606360109,
+    "y": 4,
+    "z": 8.569382116163766
+  },
+  "isPrivate": true,
+  "invitedPlayers": [],
+  "creator": "kai",
+  "generator": "grid",
+  "seed": 100432122,
+  "plots": {
+    "0,0": {
+      "owner": "kai",
+      "members": [
+        "MisterPaul4"
+      ],
+      "created": 1765118881615,
+      "name": "spawn"
+    },
+    "1,0": {
+      "owner": "kai",
+      "members": [
+        "MisterPaul4"
+      ],
+      "created": 1765119135324,
+      "name": "spawn"
+    },
+    "1,-1": {
+      "owner": "MisterPaul4",
+      "members": [],
+      "created": 1765126472059,
+      "name": "Beautiful ArtWork"
+    },
+    "2,1": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765140718432,
+      "name": "MAZE"
+    },
+    "3,1": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765140911436,
+      "name": "MAZE"
+    },
+    "3,2": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765140920666,
+      "name": "MAZE"
+    },
+    "2,2": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765140930958,
+      "name": "MAZE"
+    },
+    "0,-1": {
+      "owner": "kai",
+      "members": [],
+      "created": 1765140965389,
+      "name": "New Blocks"
+    },
+    "4,1": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765141086874,
+      "name": "MAZE"
+    },
+    "4,2": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765141095252,
+      "name": "MAZE"
+    },
+    "4,3": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765141105696,
+      "name": "MAZE"
+    },
+    "3,3": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765141114012,
+      "name": "MAZE"
+    },
+    "2,3": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765141122531,
+      "name": "MAZE"
+    },
+    "5,1": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765142469936,
+      "name": "MAZE"
+    },
+    "5,2": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765142482449,
+      "name": "MAZE"
+    },
+    "5,3": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765142494196,
+      "name": "MAZE"
+    },
+    "5,4": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765142511455,
+      "name": "MAZE"
+    },
+    "4,4": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765142519348,
+      "name": "MAZE"
+    },
+    "3,4": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765142535474,
+      "name": "MAZE"
+    },
+    "2,4": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765142548300,
+      "name": "MAZE"
+    },
+    "4,5": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765149409748,
+      "name": "Stairs"
+    },
+    "10,10": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765153289736,
+      "name": "Why Are You Here?"
+    },
+    "0,-3": {
+      "owner": "kai",
+      "members": [
+        "Arson"
+      ],
+      "created": 1765309624909,
+      "name": "Solar Powered Bench"
+    }
+  }
+}

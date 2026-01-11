@@ -1,0 +1,20 @@
+{
+  "spawnPos": {
+    "x": 7.527175535358801,
+    "y": 4,
+    "z": 8.080288218690574
+  },
+  "isPrivate": true,
+  "invitedPlayers": [],
+  "creator": "kai",
+  "generator": "grid",
+  "seed": 952087737,
+  "plots": {
+    "0,0": {
+      "owner": "kai",
+      "members": [],
+      "created": 1765117300218,
+      "name": "spawn"
+    }
+  }
+}

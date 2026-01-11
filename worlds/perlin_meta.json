@@ -1,0 +1,14 @@
+{
+  "spawnPos": {
+    "x": 0.5,
+    "y": 4,
+    "z": 0.5
+  },
+  "isPrivate": true,
+  "invitedPlayers": [
+    "anya"
+  ],
+  "creator": "kai",
+  "generator": "perlin",
+  "seed": 1483952568
+}

@@ -1,0 +1,601 @@
+{
+  "spawnPos": {
+    "x": -0.0674437431848784,
+    "y": 4,
+    "z": 2.333880737824996
+  },
+  "isPrivate": false,
+  "invitedPlayers": [],
+  "generator": "flat",
+  "seed": 2703103,
+  "plots": {
+    "0,0": {
+      "owner": "kai",
+      "members": [],
+      "created": 1765042976175,
+      "name": "spawn"
+    },
+    "0,-1": {
+      "owner": "kai",
+      "members": [],
+      "created": 1765043840547,
+      "name": "spawn"
+    },
+    "-1,-1": {
+      "owner": "kai",
+      "members": [],
+      "created": 1765043845779,
+      "name": "spawn"
+    },
+    "-1,0": {
+      "owner": "kai",
+      "members": [],
+      "created": 1765043848360,
+      "name": "spawn"
+    },
+    "1,-1": {
+      "owner": "kai",
+      "members": [
+        "MisterPaul4"
+      ],
+      "created": 1765047240159,
+      "name": "statues"
+    },
+    "1,0": {
+      "owner": "kai",
+      "members": [
+        "MisterPaul4"
+      ],
+      "created": 1765047245540,
+      "name": "statues"
+    },
+    "1,1": {
+      "owner": "kai",
+      "members": [
+        "MisterPaul4"
+      ],
+      "created": 1765047254139,
+      "name": "statues"
+    },
+    "-2,-1": {
+      "owner": "MisterPaul4",
+      "members": [
+        "kai",
+        "Ulysses"
+      ],
+      "created": 1765050526245,
+      "name": "Stage"
+    },
+    "-1,-3": {
+      "owner": "kai",
+      "members": [
+        "MisterPaul4"
+      ],
+      "created": 1765050572065,
+      "name": "spongebob cakepants"
+    },
+    "-6,-1": {
+      "owner": "MisterPaul4",
+      "members": [
+        "kai"
+      ],
+      "created": 1765056525175,
+      "name": "Sacrifice To The Uranium Gods"
+    },
+    "-3,-4": {
+      "owner": "kai",
+      "members": [],
+      "created": 1765056771834,
+      "name": "house"
+    },
+    "-3,-5": {
+      "owner": "kai",
+      "members": [],
+      "created": 1765056780474,
+      "name": "house"
+    },
+    "-4,-4": {
+      "owner": "kai",
+      "members": [],
+      "created": 1765056784265,
+      "name": "house"
+    },
+    "-3,1": {
+      "owner": "kai",
+      "members": [
+        "UlyssesS.Grant"
+      ],
+      "created": 1765056829994,
+      "name": "pyramid"
+    },
+    "-2,1": {
+      "owner": "kai",
+      "members": [
+        "UlyssesS.Grant"
+      ],
+      "created": 1765056868494,
+      "name": "pyramid"
+    },
+    "-2,2": {
+      "owner": "kai",
+      "members": [
+        "UlyssesS.Grant"
+      ],
+      "created": 1765056873099,
+      "name": "pyramid"
+    },
+    "-3,2": {
+      "owner": "kai",
+      "members": [
+        "UlyssesS.Grant"
+      ],
+      "created": 1765056876882,
+      "name": "pyramid"
+    },
+    "-1,-2": {
+      "owner": "kai",
+      "members": [
+        "MisterPaul4"
+      ],
+      "created": 1765059523964,
+      "name": "spongebob cakepants"
+    },
+    "-2,-2": {
+      "owner": "kai",
+      "members": [
+        "MisterPaul4",
+        "Ulysses"
+      ],
+      "created": 1765059549545,
+      "name": "spongebob cakepants"
+    },
+    "-2,-3": {
+      "owner": "kai",
+      "members": [
+        "MisterPaul4"
+      ],
+      "created": 1765059727835,
+      "name": "spongebob cakepants"
+    },
+    "-4,-3": {
+      "owner": "MisterPaul4",
+      "members": [],
+      "created": 1765060306887,
+      "name": "Skyblock"
+    },
+    "0,5": {
+      "owner": "HAZARD_WARNING",
+      "members": [],
+      "created": 1765065397553,
+      "name": "Spamton"
+    },
+    "-2,4": {
+      "owner": "MisterPaul4",
+      "members": [],
+      "created": 1765070138718,
+      "name": "Jerry The Living Block"
+    },
+    "0,-5": {
+      "owner": null,
+      "members": [],
+      "created": 1765072676191
+    },
+    "0,-7": {
+      "owner": "kai",
+      "members": [],
+      "created": 1765117802483
+    },
+    "-1,2": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765136660216,
+      "name": "ziggurat"
+    },
+    "-1,1": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765136675946,
+      "name": "ziggurat"
+    },
+    "0,1": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765136689290,
+      "name": "bush"
+    },
+    "0,2": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765136712918,
+      "name": "Very Dangerous Square"
+    },
+    "-5,-1": {
+      "owner": "UlyssesS.Grant",
+      "members": [
+        "apple"
+      ],
+      "created": 1765137376107,
+      "name": "\"non radioactive\" apple"
+    },
+    "-5,-2": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765137388556,
+      "name": "\"non radioactive\" apple"
+    },
+    "-3,0": {
+      "owner": "UlyssesS.Grant",
+      "members": [
+        "apple"
+      ],
+      "created": 1765137801553,
+      "name": "pool"
+    },
+    "-2,0": {
+      "owner": "UlyssesS.Grant",
+      "members": [
+        "apple"
+      ],
+      "created": 1765137821275,
+      "name": "hill"
+    },
+    "-4,1": {
+      "owner": "UlyssesS.Grant",
+      "members": [
+        "apple"
+      ],
+      "created": 1765138491232,
+      "name": "meeting house"
+    },
+    "-4,0": {
+      "owner": "UlyssesS.Grant",
+      "members": [
+        "apple"
+      ],
+      "created": 1765138513202,
+      "name": "meeting house"
+    },
+    "-4,-1": {
+      "owner": "UlyssesS.Grant",
+      "members": [
+        "apple"
+      ],
+      "created": 1765138724678,
+      "name": "kitchen"
+    },
+    "-4,-2": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765138766829
+    },
+    "2,-2": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765139783492,
+      "name": "tower"
+    },
+    "3,-2": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765139832739
+    },
+    "-3,-2": {
+      "owner": "UlyssesS.Grant",
+      "members": [
+        "MisterPaul4"
+      ],
+      "created": 1765139973416,
+      "name": "The Nether"
+    },
+    "-9,0": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765140106668,
+      "name": "Wishing Well"
+    },
+    "-3,-3": {
+      "owner": "apple",
+      "members": [],
+      "created": 1765212712783,
+      "name": "Prison"
+    },
+    "-13,6": {
+      "owner": "Arson",
+      "members": [],
+      "created": 1765217524399,
+      "name": "<Twin Towers>"
+    },
+    "-7,-1": {
+      "owner": "Cardoor",
+      "members": [],
+      "created": 1765217588985,
+      "name": "chez man"
+    },
+    "-7,-3": {
+      "owner": "Cardoor",
+      "members": [],
+      "created": 1765218393275,
+      "name": "mossy cobblestone monument"
+    },
+    "-7,-2": {
+      "owner": "Cardoor",
+      "members": [
+        "misterpaul4",
+        "MisterPaul4"
+      ],
+      "created": 1765218401540,
+      "name": "nucklear rocket"
+    },
+    "1,-2": {
+      "owner": "Cardoor",
+      "members": [],
+      "created": 1765221259204
+    },
+    "-1,5": {
+      "owner": "Cardoor",
+      "members": [],
+      "created": 1765221338209
+    },
+    "-1,4": {
+      "owner": "Cardoor",
+      "members": [],
+      "created": 1765221347635,
+      "name": "little bush"
+    },
+    "-11,-5": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765223001968,
+      "name": "nothing to see here"
+    },
+    "-12,-4": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1765223038634,
+      "name": "nothing to see here"
+    },
+    "-8,0": {
+      "owner": "kai",
+      "members": [],
+      "created": 1765241157557,
+      "name": "Prison"
+    },
+    "-8,1": {
+      "owner": "kai",
+      "members": [],
+      "created": 1765241302105,
+      "name": "Prison"
+    },
+    "-8,2": {
+      "owner": "kai",
+      "members": [],
+      "created": 1765242749665,
+      "name": "Prison Yard"
+    },
+    "-8,-1": {
+      "owner": "banana",
+      "members": [],
+      "created": 1765244023065,
+      "name": "chloes plot"
+    },
+    "-2,-6": {
+      "owner": "apple",
+      "members": [],
+      "created": 1765280700586,
+      "name": "nuclear reactor"
+    },
+    "-5,1": {
+      "owner": "apple",
+      "members": [],
+      "created": 1765282827863,
+      "name": "library"
+    },
+    "-6,1": {
+      "owner": "apple",
+      "members": [
+        "banana"
+      ],
+      "created": 1765283645649,
+      "name": "library"
+    },
+    "-7,1": {
+      "owner": "apple",
+      "members": [],
+      "created": 1765284328101,
+      "name": "shame on you for being here"
+    },
+    "0,-4": {
+      "owner": "HelpME123",
+      "members": [
+        "HelpME123"
+      ],
+      "created": 1765292089028,
+      "name": "Plane"
+    },
+    "-3,-19": {
+      "owner": "Arson",
+      "members": [],
+      "created": 1765296358178
+    },
+    "-7,0": {
+      "owner": "Cardoor",
+      "members": [],
+      "created": 1765296700759,
+      "name": "house"
+    },
+    "-1,-5": {
+      "owner": "Arson",
+      "members": [],
+      "created": 1765301897221,
+      "name": "Archer's plot"
+    },
+    "-6,0": {
+      "owner": "banana",
+      "members": [],
+      "created": 1765322260063,
+      "name": "cafe"
+    },
+    "-1,-4": {
+      "owner": "kai",
+      "members": [
+        "MisterPaul4"
+      ],
+      "created": 1765325146610,
+      "name": "plane/stage"
+    },
+    "-2,-4": {
+      "owner": "kai",
+      "members": [
+        "MisterPaul4"
+      ],
+      "created": 1765325181038,
+      "name": "stage"
+    },
+    "-3,3": {
+      "owner": "HelpME123",
+      "members": [],
+      "created": 1765371269661,
+      "name": "chese"
+    },
+    "2,0": {
+      "owner": "HelpME123",
+      "members": [],
+      "created": 1765376803421,
+      "name": "jet"
+    },
+    "0,-2": {
+      "owner": "HelpME123",
+      "members": [],
+      "created": 1765378223849,
+      "name": "city"
+    },
+    "1,2": {
+      "owner": "kai",
+      "members": [],
+      "created": 1765378659097,
+      "name": "statues"
+    },
+    "-8,-8": {
+      "owner": "MisterPaul4",
+      "members": [],
+      "created": 1765384851507,
+      "name": "X Marks The Spot!"
+    },
+    "-6,-7": {
+      "owner": "Cardoor",
+      "members": [],
+      "created": 1765385338862,
+      "name": "67"
+    },
+    "-7,-6": {
+      "owner": "BlackManta",
+      "members": [],
+      "created": 1765457968506,
+      "name": "casoh cheese"
+    },
+    "6,7": {
+      "owner": "kai",
+      "members": [],
+      "created": 1765458128550,
+      "name": "67!!"
+    },
+    "-10,0": {
+      "owner": "Arson",
+      "members": [],
+      "created": 1765565585068,
+      "name": "<Green House>"
+    },
+    "-10,1": {
+      "owner": "Arson",
+      "members": [],
+      "created": 1765565668108,
+      "name": "<Green House>"
+    },
+    "-4,4": {
+      "owner": "apple",
+      "members": [],
+      "created": 1765907258804,
+      "name": "some cult like thing"
+    },
+    "-7,3": {
+      "owner": "Cardoor",
+      "members": [],
+      "created": 1765983263459,
+      "name": "no tunneling out of prison"
+    },
+    "-7,4": {
+      "owner": "Cardoor",
+      "members": [],
+      "created": 1765983321390,
+      "name": "no tunneling out of prison"
+    },
+    "-5,-4": {
+      "owner": "apple",
+      "members": [],
+      "created": 1765986170376,
+      "name": "toilet of doom and despair"
+    },
+    "0,-3": {
+      "owner": "kai",
+      "members": [
+        "HelpME123"
+      ],
+      "created": 1766422301291,
+      "name": "city"
+    },
+    "2,-1": {
+      "owner": "kai",
+      "members": [],
+      "created": 1766494566655,
+      "name": "put 2 portals on side & bottom"
+    },
+    "-11,-4": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1767014068058,
+      "name": "nothing to see here"
+    },
+    "-3,-1": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1767014693123,
+      "name": "The Nether"
+    },
+    "0,67": {
+      "owner": "UlyssesS.Grant",
+      "members": [],
+      "created": 1767794959429,
+      "name": "stupid meme"
+    },
+    "-12,0": {
+      "owner": "Cardoor",
+      "members": [],
+      "created": 1767806018750
+    },
+    "-6,-4": {
+      "owner": "MikeIsCool",
+      "members": [],
+      "created": 1767813949783
+    },
+    "-5,-3": {
+      "owner": "MikeIsCool",
+      "members": [],
+      "created": 1767839802992,
+      "name": "Mike's Place"
+    },
+    "-8,-6": {
+      "owner": "kai",
+      "members": [
+        "BlackManta"
+      ],
+      "created": 1767963969025,
+      "name": "casoh cheese"
+    },
+    "-5,0": {
+      "owner": "kai",
+      "members": [],
+      "created": 1767973322424,
+      "name": "Empty (leave note to claim)"
+    }
+  }
+}

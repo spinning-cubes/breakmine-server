@@ -1,0 +1,16 @@
+{
+  "UlyssesS.Grant": {
+    "username": "UlyssesS.Grant",
+    "accepted": true
+  },
+  "plot": {
+    "accepted": false,
+    "username": "plot",
+    "requestedByUser": "apple"
+  },
+  "banana": {
+    "accepted": true,
+    "username": "banana",
+    "requestedByUser": "apple"
+  }
+}
